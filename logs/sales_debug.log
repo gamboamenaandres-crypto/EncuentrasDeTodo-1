@@ -1,0 +1,61 @@
+[2025-11-14 23:49:48] Starting transaction for user=1
+[2025-11-14 23:49:48] InventarioModel loaded from: C:\xampp\htdocs\ENCUENTRADETODO\models\InventarioModel.php
+[2025-11-14 23:49:48] Inserted factura id=13, total=90000
+[2025-11-14 23:49:48] Updating stock for product=1, qty=2
+[2025-11-14 23:49:48] InventarioModel:updateStock start id=1, qty=2
+[2025-11-14 23:49:48] updateStock affected_rows=1 for id=1
+[2025-11-14 23:49:48] updateStock returned TRUE for product=1
+[2025-11-15 00:05:15] Starting transaction for user=2
+[2025-11-15 00:05:15] InventarioModel loaded from: C:\xampp\htdocs\ENCUENTRADETODO\models\InventarioModel.php
+[2025-11-15 00:05:15] Inserted factura id=14, total=45000
+[2025-11-15 00:05:15] Updating stock for product=1, qty=1
+[2025-11-15 00:05:15] InventarioModel:updateStock start id=1, qty=1
+[2025-11-15 00:05:15] updateStock affected_rows=1 for id=1
+[2025-11-15 00:05:15] updateStock returned TRUE for product=1
+[2025-11-15 07:42:13] Starting transaction for user=2
+[2025-11-15 07:42:13] InventarioModel loaded from: C:\xampp\htdocs\ENCUENTRADETODO\models\InventarioModel.php
+[2025-11-15 07:42:13] Inserted factura id=15, total=45000
+[2025-11-15 07:42:13] Updating stock for product=1, qty=1
+[2025-11-15 07:42:13] InventarioModel:updateStock start id=1, qty=1
+[2025-11-15 07:42:13] updateStock affected_rows=1 for id=1
+[2025-11-15 07:42:13] updateStock returned TRUE for product=1
+[2025-11-15 10:15:05] Starting transaction for user=2
+[2025-11-15 10:15:05] InventarioModel loaded from: C:\xampp\htdocs\ENCUENTRADETODO\models\InventarioModel.php
+[2025-11-15 10:15:05] Inserted factura id=16, total=90000
+[2025-11-15 10:15:05] Updating stock for product=1, qty=2
+[2025-11-15 10:15:05] InventarioModel:updateStock start id=1, qty=2
+[2025-11-15 10:15:05] updateStock affected_rows=1 for id=1
+[2025-11-15 10:15:05] updateStock returned TRUE for product=1
+[2025-11-15 10:50:53] Starting transaction for user=1
+[2025-11-15 10:50:53] InventarioModel loaded from: C:\xampp\htdocs\ENCUENTRADETODO\models\InventarioModel.php
+[2025-11-15 10:50:53] Inserted factura id=17, total=12065000
+[2025-11-15 10:50:53] Updating stock for product=1, qty=45
+[2025-11-15 10:50:53] InventarioModel:updateStock start id=1, qty=45
+[2025-11-15 10:50:53] updateStock affected_rows=1 for id=1
+[2025-11-15 10:50:53] updateStock returned TRUE for product=1
+[2025-11-15 10:50:53] Updating stock for product=2, qty=52
+[2025-11-15 10:50:53] InventarioModel:updateStock start id=2, qty=52
+[2025-11-15 10:50:53] updateStock affected_rows=1 for id=2
+[2025-11-15 10:50:53] updateStock returned TRUE for product=2
+[2025-11-15 10:50:53] Updating stock for product=3, qty=49
+[2025-11-15 10:50:53] InventarioModel:updateStock start id=3, qty=49
+[2025-11-15 10:50:53] updateStock affected_rows=1 for id=3
+[2025-11-15 10:50:53] updateStock returned TRUE for product=3
+[2025-11-20 16:52:04] Starting transaction for user=1
+[2025-11-20 16:52:04] InventarioModel loaded from: C:\xampp\htdocs\ENCUENTRADETODO\models\InventarioModel.php
+[2025-11-20 16:52:04] Inserted factura id=18, total=200000
+[2025-11-20 16:52:04] Updating stock for product=2, qty=1
+[2025-11-20 16:52:04] InventarioModel:updateStock start id=2, qty=1
+[2025-11-20 16:52:04] updateStock affected_rows=1 for id=2
+[2025-11-20 16:52:04] updateStock returned TRUE for product=2
+[2025-11-20 16:52:04] Updating stock for product=3, qty=1
+[2025-11-20 16:52:04] InventarioModel:updateStock start id=3, qty=1
+[2025-11-20 16:52:04] updateStock affected_rows=1 for id=3
+[2025-11-20 16:52:04] updateStock returned TRUE for product=3
+[2025-11-20 17:42:40] Starting transaction for user=1
+[2025-11-20 17:42:40] InventarioModel loaded from: C:\xampp\htdocs\ENCUENTRADETODO\models\InventarioModel.php
+[2025-11-20 17:42:40] Inserted factura id=19, total=20000
+[2025-11-20 17:42:40] Updating stock for product=5, qty=1
+[2025-11-20 17:42:40] InventarioModel:updateStock start id=5, qty=1
+[2025-11-20 17:42:40] updateStock affected_rows=1 for id=5
+[2025-11-20 17:42:40] updateStock returned TRUE for product=5

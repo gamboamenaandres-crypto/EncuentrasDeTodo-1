@@ -1,0 +1,180 @@
+[2025-11-15 04:51:21] AuthController: login POST for username='admin' from ::1
+[2025-11-15 04:51:21] Login attempt for username='admin'
+[2025-11-15 04:51:21] Found user id=1, stored password length=57
+[2025-11-15 04:51:21] Password verification failed for user id=1
+[2025-11-15 04:51:21] AuthController: findUserByCredentials returned FALSE
+[2025-11-15 04:51:27] AuthController: login POST for username='admin' from ::1
+[2025-11-15 04:51:27] Login attempt for username='admin'
+[2025-11-15 04:51:27] Found user id=1, stored password length=57
+[2025-11-15 04:51:27] Password verification failed for user id=1
+[2025-11-15 04:51:27] AuthController: findUserByCredentials returned FALSE
+[2025-11-15 05:03:42] AuthController: login POST for username='admin' from ::1
+[2025-11-15 05:03:42] Login attempt for username='admin'
+[2025-11-15 05:03:42] Found user id=1, stored password length=60
+[2025-11-15 05:03:42] Password verified for user id=1
+[2025-11-15 05:03:42] AuthController: findUserByCredentials returned USER
+[2025-11-15 05:06:13] AuthController: login POST for username='cajero1' from ::1
+[2025-11-15 05:06:13] Login attempt for username='cajero1'
+[2025-11-15 05:06:13] Found user id=2, stored password length=60
+[2025-11-15 05:06:13] Password verified for user id=2
+[2025-11-15 05:06:13] AuthController: findUserByCredentials returned USER
+[2025-11-15 05:11:42] AuthController: login POST for username='admin' from ::1
+[2025-11-15 05:11:42] Login attempt for username='admin'
+[2025-11-15 05:11:42] Found user id=1, stored password length=60
+[2025-11-15 05:11:42] Password verified for user id=1
+[2025-11-15 05:11:42] AuthController: findUserByCredentials returned USER
+[2025-11-15 05:17:00] AuthController: login POST for username='admin' from ::1
+[2025-11-15 05:17:00] Login attempt for username='admin'
+[2025-11-15 05:17:00] Found user id=1, stored password length=60
+[2025-11-15 05:17:00] Password verified for user id=1
+[2025-11-15 05:17:00] AuthController: findUserByCredentials returned USER
+[2025-11-14 23:33:38] AuthController: login POST for username='admin' from ::1
+[2025-11-14 23:33:38] Login attempt for username='admin'
+[2025-11-14 23:33:38] Found user id=1, stored password length=60
+[2025-11-14 23:33:38] Password verified for user id=1
+[2025-11-14 23:33:38] AuthController: findUserByCredentials returned USER
+[2025-11-14 23:43:53] AuthController: login POST for username='admin' from ::1
+[2025-11-14 23:43:53] Login attempt for username='admin'
+[2025-11-14 23:43:53] Found user id=1, stored password length=60
+[2025-11-14 23:43:53] Password verified for user id=1
+[2025-11-14 23:43:53] AuthController: findUserByCredentials returned USER
+[2025-11-15 00:05:07] AuthController: login POST for username='cajero1' from ::1
+[2025-11-15 00:05:07] Login attempt for username='cajero1'
+[2025-11-15 00:05:07] Found user id=2, stored password length=60
+[2025-11-15 00:05:07] Password verified for user id=2
+[2025-11-15 00:05:07] AuthController: findUserByCredentials returned USER
+[2025-11-15 06:21:40] AuthController: login POST for username='andres' from ::1
+[2025-11-15 06:21:40] Login attempt for username='andres'
+[2025-11-15 06:21:40] No user found for username='andres'
+[2025-11-15 06:21:40] AuthController: findUserByCredentials returned FALSE
+[2025-11-15 06:22:07] AuthController: login POST for username='1045488828' from ::1
+[2025-11-15 06:22:07] Login attempt for username='1045488828'
+[2025-11-15 06:22:07] No user found for username='1045488828'
+[2025-11-15 06:22:07] AuthController: findUserByCredentials returned FALSE
+[2025-11-15 06:22:39] AuthController: login POST for username='Admi' from ::1
+[2025-11-15 06:22:39] Login attempt for username='Admi'
+[2025-11-15 06:22:39] No user found for username='Admi'
+[2025-11-15 06:22:39] AuthController: findUserByCredentials returned FALSE
+[2025-11-15 06:25:28] AuthController: login POST for username='Admi' from ::1
+[2025-11-15 06:25:28] Login attempt for username='Admi'
+[2025-11-15 06:25:28] No user found for username='Admi'
+[2025-11-15 06:25:28] AuthController: findUserByCredentials returned FALSE
+[2025-11-15 06:25:42] AuthController: login POST for username='cajero1' from ::1
+[2025-11-15 06:25:42] Login attempt for username='cajero1'
+[2025-11-15 06:25:42] Found user id=2, stored password length=60
+[2025-11-15 06:25:42] Password verification failed for user id=2
+[2025-11-15 06:25:42] AuthController: findUserByCredentials returned FALSE
+[2025-11-15 06:29:36] AuthController: login POST for username='cajero1' from ::1
+[2025-11-15 06:29:36] Login attempt for username='cajero1'
+[2025-11-15 06:29:36] Found user id=2, stored password length=60
+[2025-11-15 06:29:36] Password verification failed for user id=2
+[2025-11-15 06:29:36] AuthController: findUserByCredentials returned FALSE
+[2025-11-15 06:29:49] AuthController: login POST for username='admin' from ::1
+[2025-11-15 06:29:49] Login attempt for username='admin'
+[2025-11-15 06:29:49] Found user id=1, stored password length=60
+[2025-11-15 06:29:50] Password verification failed for user id=1
+[2025-11-15 06:29:49] AuthController: findUserByCredentials returned FALSE
+[2025-11-15 06:30:16] AuthController: login POST for username='1045488828' from ::1
+[2025-11-15 06:30:16] Login attempt for username='1045488828'
+[2025-11-15 06:30:16] No user found for username='1045488828'
+[2025-11-15 06:30:16] AuthController: findUserByCredentials returned FALSE
+[2025-11-15 06:30:39] AuthController: login POST for username='andrses' from ::1
+[2025-11-15 06:30:39] Login attempt for username='andrses'
+[2025-11-15 06:30:39] No user found for username='andrses'
+[2025-11-15 06:30:39] AuthController: findUserByCredentials returned FALSE
+[2025-11-15 06:31:31] AuthController: login POST for username='admin' from ::1
+[2025-11-15 06:31:31] Login attempt for username='admin'
+[2025-11-15 06:31:31] Found user id=1, stored password length=60
+[2025-11-15 06:31:32] Password verification failed for user id=1
+[2025-11-15 06:31:31] AuthController: findUserByCredentials returned FALSE
+[2025-11-15 06:31:36] AuthController: login POST for username='Admin' from ::1
+[2025-11-15 06:31:36] Login attempt for username='Admin'
+[2025-11-15 06:31:36] Found user id=1, stored password length=60
+[2025-11-15 06:31:37] Password verification failed for user id=1
+[2025-11-15 06:31:36] AuthController: findUserByCredentials returned FALSE
+[2025-11-15 06:32:01] AuthController: login POST for username='york' from ::1
+[2025-11-15 06:32:01] Login attempt for username='york'
+[2025-11-15 06:32:01] No user found for username='york'
+[2025-11-15 06:32:01] AuthController: findUserByCredentials returned FALSE
+[2025-11-15 06:32:11] AuthController: login POST for username='savio' from ::1
+[2025-11-15 06:32:11] Login attempt for username='savio'
+[2025-11-15 06:32:11] No user found for username='savio'
+[2025-11-15 06:32:11] AuthController: findUserByCredentials returned FALSE
+[2025-11-15 06:33:18] AuthController: login POST for username='Admin' from ::1
+[2025-11-15 06:33:18] Login attempt for username='Admin'
+[2025-11-15 06:33:18] Found user id=1, stored password length=60
+[2025-11-15 06:33:18] Password verified for user id=1
+[2025-11-15 06:33:18] AuthController: findUserByCredentials returned USER
+[2025-11-15 06:35:02] AuthController: login POST for username='cajero1' from ::1
+[2025-11-15 06:35:02] Login attempt for username='cajero1'
+[2025-11-15 06:35:02] Found user id=2, stored password length=60
+[2025-11-15 06:35:02] Password verified for user id=2
+[2025-11-15 06:35:02] AuthController: findUserByCredentials returned USER
+[2025-11-15 06:35:28] AuthController: login POST for username='usuario' from ::1
+[2025-11-15 06:35:28] Login attempt for username='usuario'
+[2025-11-15 06:35:28] No user found for username='usuario'
+[2025-11-15 06:35:28] AuthController: findUserByCredentials returned FALSE
+[2025-11-15 06:35:46] AuthController: login POST for username='cliente' from ::1
+[2025-11-15 06:35:46] Login attempt for username='cliente'
+[2025-11-15 06:35:46] No user found for username='cliente'
+[2025-11-15 06:35:46] AuthController: findUserByCredentials returned FALSE
+[2025-11-15 07:15:21] AuthController: login POST for username='Admin' from ::1
+[2025-11-15 07:15:21] Login attempt for username='Admin'
+[2025-11-15 07:15:21] Found user id=1, stored password length=60
+[2025-11-15 07:15:22] Password verified for user id=1
+[2025-11-15 07:15:21] AuthController: findUserByCredentials returned USER
+[2025-11-15 07:40:25] AuthController: login POST for username='admin' from ::1
+[2025-11-15 07:40:25] Login attempt for username='admin'
+[2025-11-15 07:40:25] Found user id=1, stored password length=60
+[2025-11-15 07:40:25] Password verified for user id=1
+[2025-11-15 07:40:25] AuthController: findUserByCredentials returned USER
+[2025-11-15 07:41:20] AuthController: login POST for username='cajero1' from ::1
+[2025-11-15 07:41:20] Login attempt for username='cajero1'
+[2025-11-15 07:41:20] Found user id=2, stored password length=60
+[2025-11-15 07:41:21] Password verified for user id=2
+[2025-11-15 07:41:20] AuthController: findUserByCredentials returned USER
+[2025-11-15 07:42:35] AuthController: login POST for username='admin' from ::1
+[2025-11-15 07:42:35] Login attempt for username='admin'
+[2025-11-15 07:42:35] Found user id=1, stored password length=60
+[2025-11-15 07:42:35] Password verified for user id=1
+[2025-11-15 07:42:35] AuthController: findUserByCredentials returned USER
+[2025-11-15 09:25:12] AuthController: login POST for username='Admin' from ::1
+[2025-11-15 09:25:12] Login attempt for username='Admin'
+[2025-11-15 09:25:12] Found user id=1, stored password length=60
+[2025-11-15 09:25:12] Password verified for user id=1
+[2025-11-15 09:25:12] AuthController: findUserByCredentials returned USER
+[2025-11-15 10:07:20] AuthController: login POST for username='Admin' from ::1
+[2025-11-15 10:07:20] Login attempt for username='Admin'
+[2025-11-15 10:07:20] Found user id=1, stored password length=60
+[2025-11-15 10:07:20] Password verified for user id=1
+[2025-11-15 10:07:20] AuthController: findUserByCredentials returned USER
+[2025-11-15 10:08:05] AuthController: login POST for username='Admin' from ::1
+[2025-11-15 10:08:05] Login attempt for username='Admin'
+[2025-11-15 10:08:05] Found user id=1, stored password length=60
+[2025-11-15 10:08:05] Password verified for user id=1
+[2025-11-15 10:08:05] AuthController: findUserByCredentials returned USER
+[2025-11-15 10:11:59] AuthController: login POST for username='cajero1' from ::1
+[2025-11-15 10:11:59] Login attempt for username='cajero1'
+[2025-11-15 10:11:59] Found user id=2, stored password length=60
+[2025-11-15 10:11:59] Password verified for user id=2
+[2025-11-15 10:11:59] AuthController: findUserByCredentials returned USER
+[2025-11-15 10:17:25] AuthController: login POST for username='Admin' from ::1
+[2025-11-15 10:17:25] Login attempt for username='Admin'
+[2025-11-15 10:17:25] Found user id=1, stored password length=60
+[2025-11-15 10:17:26] Password verified for user id=1
+[2025-11-15 10:17:25] AuthController: findUserByCredentials returned USER
+[2025-11-15 10:23:24] AuthController: login POST for username='Admin' from ::1
+[2025-11-15 10:23:24] Login attempt for username='Admin'
+[2025-11-15 10:23:24] Found user id=1, stored password length=60
+[2025-11-15 10:23:24] Password verified for user id=1
+[2025-11-15 10:23:24] AuthController: findUserByCredentials returned USER
+[2025-11-20 16:08:33] AuthController: login POST for username='admin' from ::1
+[2025-11-20 16:08:33] Login attempt for username='admin'
+[2025-11-20 16:08:33] Found user id=1, stored password length=60
+[2025-11-20 16:08:33] Password verified for user id=1
+[2025-11-20 16:08:33] AuthController: findUserByCredentials returned USER
+[2025-11-20 17:24:18] AuthController: login POST for username='admin' from ::1
+[2025-11-20 17:24:18] Login attempt for username='admin'
+[2025-11-20 17:24:18] Found user id=1, stored password length=60
+[2025-11-20 17:24:19] Password verified for user id=1
+[2025-11-20 17:24:18] AuthController: findUserByCredentials returned USER
